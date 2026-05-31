@@ -1,0 +1,21 @@
+project-files/
+
+# Fichiers de sauvegarde automatique ou temporaires créés par GNS3
+*.gns3.bak
+*.gns3~
+
+# Fichiers de configuration de dossiers XFCE
+.directory
+.DS_Store
+
+.thumbnails/
+.Trash-*/
+
+.*.swp
+.nano_history
+
+*~
+*.swp
+*.swo
+
+*.lock
